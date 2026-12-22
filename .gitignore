@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+build/
+*.egg-info/
+.little_cleaner_cache.json

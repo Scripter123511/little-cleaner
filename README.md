@@ -20,3 +20,4 @@ lc -y   # gevonden lege bestanden en mappen wissen
 lc -n   # annuleren
 ```
 deels is ai (ik heb alles gecodeerd maar ai vertelde mij hoe ik de fouten fix, niks is overgetypt)
+bro waarom is gemini hydrogen 4 er zo juist achter gekomen💀
